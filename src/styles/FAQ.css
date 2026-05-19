@@ -1,0 +1,69 @@
+/* components/FAQ.css */
+.faq {
+    padding: 80px 20px;
+    background-color: white;
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    margin-bottom: 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.faq-question:hover {
+    background-color: #e9ecef;
+}
+
+.faq-question h3 {
+    font-size: 1.1rem;
+    color: #1e3c72;
+    margin: 0;
+}
+
+.faq-icon {
+    font-size: 1.5rem;
+    color: #ff6b35;
+    font-weight: bold;
+}
+
+.faq-answer {
+    padding: 1.5rem;
+    background-color: white;
+    border-top: 1px solid #e0e0e0;
+}
+
+.faq-answer p {
+    margin: 0;
+    color: #666;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .faq {
+        padding: 50px 15px;
+    }
+
+    .faq-question h3 {
+        font-size: 1rem;
+    }
+
+    .faq-question {
+        padding: 1rem;
+    }
+}
